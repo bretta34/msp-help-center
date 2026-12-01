@@ -75,14 +75,12 @@
   .home h1 { font-size: clamp(32px, 3.6vw, 42px); font-weight: 700; margin-bottom: 8px; }
   .home .lead { font-size: 18px; color: var(--ink-2); margin: 0 0 28px; max-width: 52ch; }
   .home .split { margin-top: 4px; }
-  .dir { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 32px; }
+  .dir { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
   .dir li { margin: 0; }
-  .dir a { display: block; padding: 12px 0; text-decoration: none; color: var(--ink); border-top: 1px solid var(--line); }
-  .dir li:nth-child(-n+2) a { border-top-color: var(--ink); }
-  .dir a:hover { color: var(--black); }
-  .dir b { display: block; font-size: 18px; font-weight: 700; color: var(--blue); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
-  .dir a:hover b { color: var(--blue-hover); text-decoration-thickness: 2px; }
-  .dir span { display: block; font-size: 16px; color: var(--ink-2); margin-top: 2px; }
+  .dir a { display: block; height: 100%; padding: 16px 18px; text-decoration: none; color: var(--ink); background: var(--grey-2); border-radius: 9px; }
+  .dir a:hover { background: var(--grey); color: var(--black); }
+  .dir b { display: block; font-size: 18px; font-weight: 700; color: var(--black); }
+  .dir span { display: block; font-size: 16px; color: var(--ink-2); margin-top: 4px; }
   .home .contact-line { margin: 28px 0 0; font-size: 16px; color: var(--ink-2); max-width: 52ch; }
   .home .contact-line a { color: var(--ink); }
   .chat { background: #fff; border: 1px solid var(--line); border-radius: 9px; overflow: hidden; }
@@ -92,7 +90,7 @@
   .chat .empty p { max-width: 42ch; margin: 0; }
   .chat-note { font-size: 15px; color: var(--ink-2); margin: 10px 0 0; }
   @media (max-width: 960px) { .home .split { grid-template-columns: 1fr; gap: 36px; } .home .chatcol { order: -1; } .home { padding: 36px 0 48px; } }
-  @media (max-width: 560px) { .dir { grid-template-columns: 1fr; gap: 0; } .dir li:nth-child(2) a { border-top-color: var(--line); } .chat iframe { height: 520px; } }
+  @media (max-width: 560px) { .dir { grid-template-columns: 1fr; gap: 10px; } .chat iframe { height: 520px; } }
 
   /* Knowledge base: section nav on the left, content on the right */
   .kb { background: var(--grey-2); padding: 56px 0 64px; }
